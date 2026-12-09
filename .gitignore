@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.db
+uploads/
+chroma_db/
+*.pdf
+# 切片产物和灌库日志：38 MB,能重新生成,不该进版本库
+out/
